@@ -1,0 +1,67 @@
+ body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: palevioletred;
+}
+
+#game {
+  display: flex;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  margin: 20px auto;
+  width: 60vmin;
+  height: 60vmin;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+
+.cell {
+  height: 18vmin;
+  width: 18vmin;
+  background-color:tomato;
+  border:
+  border-radius: 1rem;
+  box-shadow: 0 0 5rem rgba(0, 0, 0, 0.3);
+  font-size: 4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 1.5vmin;
+}
+
+.cell:hover {
+  background-color: pink;
+}
+
+#status {
+  font-size: 1.2em;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1.5em;
+  border-width: 0.5rem;
+  border-color: pink;
+  border-radius: 1rem;
+  background-color: deeppink;
+  color: beige;
+  cursor: pointer;
+}
+
+#tic {
+  color: beige;
+}
+.container {
+  height: 70vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+#status {
+  color: beige;
+}
